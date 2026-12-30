@@ -1,0 +1,12 @@
+清风手写模型（handwriting.bin）使用条款
+
+本模型以中国科学院自动化研究所（CASIA）的联机手写数据库 CASIA-OLHWDB 1.0、1.1、1.2 训练。
+
+1. 可免费使用；可免费再发布、转载。再发布、转载时须注明本模型出处（清风输入法），
+   并注明模型用 CASIA-OLHWDB 数据库训练。
+2. 任何人将本模型用于商业用途，须先向中国科学院自动化研究所申请数据库的商用授权：
+   https://nlpr.ia.ac.cn/databases/handwriting/Application_form.html
+3. 本模型不适用 GPL-3.0。按现状提供，不作任何担保。
+
+引用：C.-L. Liu, F. Yin, D.-H. Wang, Q.-F. Wang, "CASIA online and offline Chinese
+handwriting databases," ICDAR 2011, pp. 37-41.
